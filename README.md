@@ -20,8 +20,8 @@ Built with Kotlin, Espresso, Robolectric, and a Page Object Model structure.
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
-   cd testersassessment-android
+   git clone https://github.com/Amorte89/testersassessment-ABN-AMRO-.git
+   cd testersassessment-ABN-AMRO-
    ```
 
 2. **Open in Android Studio**
@@ -76,8 +76,6 @@ app/build/reports/tests/testDebugUnitTest/index.html
 ```
 
 ---
-
-## Test Cases
 
 ### Where tests are stored
 
