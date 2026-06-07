@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Gradle build outputs
+.gradle/
+build/
+app/build/
+
+# Local configuration — contains SDK path, must not be committed
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+*.ipr
+*.iws
+
+# Sensitive files
+*.jks
+*.keystore
