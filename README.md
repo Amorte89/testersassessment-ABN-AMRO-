@@ -12,9 +12,12 @@ Built with Kotlin, Espresso, Robolectric, and a Page Object Model structure.
 | Tool | Version |
 |---|---|
 | Android Studio | Hedgehog or newer |
-| Java | **8 (JDK 8)** — see note below |
+| Java | **JDK 11** (max JDK 15) — see note below |
 | Android SDK | API 29 (installed via SDK Manager) |
 | Gradle | 6.7.1 (managed by the Gradle wrapper — no manual install needed) |
+
+**Java version requirement:** This project uses Gradle 6.7.1 and AGP 4.0.1, which are **incompatible with Java 16+**.
+> Starting from Java 16, the JVM enforces strong module encapsulation and blocks internal JDK reflection
 
 ### Steps
 
